@@ -1,0 +1,12 @@
+# Compiled binaries
+a.out
+*.o
+*.a
+
+# macOS
+.DS_Store
+__MACOSX/
+
+# Editor
+.vscode/
+*.swp

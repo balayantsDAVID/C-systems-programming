@@ -1,0 +1,2 @@
+Hello, this is content for file 1.
+This is the second line.
