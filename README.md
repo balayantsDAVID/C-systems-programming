@@ -1,6 +1,6 @@
 # c-systems-programming
 
-C programming exercises and projects from Picsart Academy DevHatch.
+C programming exercises and projects from Picsart Academy DevHack.
 Topics covered: Computer Architecture, Operating Systems, File Systems,
 Memory Management, Data Representation, and System Programming.
 
